@@ -148,8 +148,6 @@ MIT License. See [LICENSE](LICENSE) for the full text.
   title   = {Detecting and Correcting Surface-Form Leakage in Autonomous
              Cyber-Defense Benchmarks},
   author  = {Kalaiah, Umashankara},
-  journal = {International Journal of Systems and Software Security and
-             Protection (IJSSSP)},
   year    = {20XX}
 }
 ```
